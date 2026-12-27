@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Võimenda iga kaardi heli kuni 800% videotes ja mängudes. Täisekraan töötab, kerge, privaatsust hoidev ja avatud lähtekoodiga."
+  },
+  "volume": {
+    "message": "Helitugevus"
+  },
+  "remember": {
+    "message": "Jäta selle saidi helitugevus meelde"
+  },
+  "invert": {
+    "message": "Pööra kerimisratta suund"
+  },
+  "unsupported": {
+    "message": "See ei tööta sellel lehel."
+  },
+  "clickToActivate": {
+    "message": "Aktiveerimiseks klõpsa lehel."
+  },
+  "blocked": {
+    "message": "Seda pleierit ei saa võimendada."
+  },
+  "noMedia": {
+    "message": "Esita video või laul."
+  },
+  "sourceCode": {
+    "message": "Lähtekood"
+  },
+  "extraLoud": {
+    "message": "Eriti vali"
+  },
+  "reloadPage": {
+    "message": "Toimimiseks laadi leht uuesti"
+  },
+  "highVolume": {
+    "message": "See on vali. Hoia oma kõrvu ja kõlareid."
+  }
+}

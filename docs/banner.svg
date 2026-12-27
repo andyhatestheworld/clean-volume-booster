@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="clean-volume-booster: louder tabs">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16213a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b9bff"/>
+      <stop offset="1" stop-color="#007aff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace">
+    <text x="70" y="156" font-size="50" font-weight="700" fill="#e6edf3">clean-volume-booster</text>
+    <text x="72" y="200" font-size="21" fill="#9198a1">louder tabs</text>
+  </g>
+
+  <!-- the icon -->
+  <g transform="translate(752 98) scale(.077)">
+    <rect width="1610" height="1610" rx="340" fill="#007aff"/>
+    <g transform="translate(-161 -161)" fill="#fff">
+      <path d="M397 850C397 820 421 796 451 796H585.5V1135H451C421 1135 397 1111 397 1081Z"/>
+      <path d="M635 792L895 583Q912 569 930 569C954 569 973 589 973 612V1320C973 1344 954 1363 930 1363Q912 1363 895 1349L635 1139Z"/>
+      <path id="c" d="M1090 834Q1078 822 1078 805C1078 783 1096 765 1118 765Q1135 765 1147 776L1309 937Q1321 949 1321 966Q1321 983 1309 995L1147 1156Q1135 1167 1119 1167C1096 1167 1078 1148 1078 1126Q1078 1109 1090 1097L1193 994Q1205 982 1205 966Q1205 950 1193 938Z"/>
+      <use xlink:href="#c" x="214"/>
+    </g>
+  </g>
+
+  <!-- 100% to 800%, the presets in the popup -->
+  <g fill="url(#bar)">
+    <rect x="930" y="222" width="40" height="22" rx="7" fill="#3a4866"/>
+    <rect x="990" y="200" width="40" height="44" rx="7"/>
+    <rect x="1050" y="156" width="40" height="88" rx="7"/>
+    <rect x="1110" y="112" width="40" height="132" rx="7"/>
+    <rect x="1170" y="68" width="40" height="176" rx="7"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="13" fill="#9198a1" text-anchor="middle">
+    <text x="950" y="268">100%</text><text x="1010" y="268">200%</text><text x="1070" y="268">400%</text><text x="1130" y="268">600%</text><text x="1190" y="268">800%</text>
+  </g>
+</svg>

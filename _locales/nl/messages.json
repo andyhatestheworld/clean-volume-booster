@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Versterk het geluid van elk tabblad tot 800% voor video's en games. Volledig scherm blijft werken. Licht, privé, open source."
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "remember": {
+    "message": "Volume onthouden op deze site"
+  },
+  "invert": {
+    "message": "Muiswiel omkeren"
+  },
+  "unsupported": {
+    "message": "Werkt niet op deze pagina."
+  },
+  "clickToActivate": {
+    "message": "Klik op de pagina om te activeren."
+  },
+  "blocked": {
+    "message": "Deze speler kan niet worden versterkt."
+  },
+  "noMedia": {
+    "message": "Speel een video of lied af."
+  },
+  "sourceCode": {
+    "message": "Broncode"
+  },
+  "extraLoud": {
+    "message": "Extra luid"
+  },
+  "reloadPage": {
+    "message": "Laad de pagina opnieuw om het te laten werken"
+  },
+  "highVolume": {
+    "message": "Dit is hard. Pas op voor je oren en speakers."
+  }
+}

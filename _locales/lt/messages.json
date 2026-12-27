@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Sustiprinkite bet kurio skirtuko garsą iki 800 % vaizdo įrašams ir žaidimams. Veikia visas ekranas. Lengva, privatu, atvira."
+  },
+  "volume": {
+    "message": "Garsumas"
+  },
+  "remember": {
+    "message": "Prisiminti šios svetainės garsumą"
+  },
+  "invert": {
+    "message": "Atvirkšti pelės ratuko kryptį"
+  },
+  "unsupported": {
+    "message": "Šiame puslapyje neveikia."
+  },
+  "clickToActivate": {
+    "message": "Norėdami suaktyvinti, spustelėkite puslapį."
+  },
+  "blocked": {
+    "message": "Šio grotuvo garso sustiprinti negalima."
+  },
+  "noMedia": {
+    "message": "Paleiskite vaizdo įrašą arba dainą."
+  },
+  "sourceCode": {
+    "message": "Pirminis kodas"
+  },
+  "extraLoud": {
+    "message": "Itin garsiai"
+  },
+  "reloadPage": {
+    "message": "Kad veiktų, įkelkite puslapį iš naujo"
+  },
+  "highVolume": {
+    "message": "Labai garsu. Saugokite ausis ir garsiakalbius."
+  }
+}

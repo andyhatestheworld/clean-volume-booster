@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Voimista minkä tahansa välilehden ääni jopa 800 %:iin. Koko näyttö toimii. Kevyt, yksityisyyttä suojaava, avoin lähdekoodi."
+  },
+  "volume": {
+    "message": "Äänenvoimakkuus"
+  },
+  "remember": {
+    "message": "Muista äänenvoimakkuus tällä sivustolla"
+  },
+  "invert": {
+    "message": "Käännä vierityspyörän suunta"
+  },
+  "unsupported": {
+    "message": "Ei toimi tällä sivulla."
+  },
+  "clickToActivate": {
+    "message": "Aktivoi napsauttamalla sivua."
+  },
+  "blocked": {
+    "message": "Tätä soitinta ei voi voimistaa."
+  },
+  "noMedia": {
+    "message": "Toista video tai kappale."
+  },
+  "sourceCode": {
+    "message": "Lähdekoodi"
+  },
+  "extraLoud": {
+    "message": "Erittäin kova"
+  },
+  "reloadPage": {
+    "message": "Lataa sivu uudelleen, jotta se toimii"
+  },
+  "highVolume": {
+    "message": "Tämä on kovalla. Varo korviasi ja kaiuttimia."
+  }
+}

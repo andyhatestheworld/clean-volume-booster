@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Wzmocnij dźwięk każdej karty do 800% w filmach i grach. Pełny ekran działa. Lekki, chroni prywatność, open source."
+  },
+  "volume": {
+    "message": "Głośność"
+  },
+  "remember": {
+    "message": "Zapamiętaj głośność na tej stronie"
+  },
+  "invert": {
+    "message": "Odwróć kierunek kółka przewijania"
+  },
+  "unsupported": {
+    "message": "Nie działa na tej stronie."
+  },
+  "clickToActivate": {
+    "message": "Kliknij stronę, aby aktywować."
+  },
+  "blocked": {
+    "message": "Nie można wzmocnić tego odtwarzacza."
+  },
+  "noMedia": {
+    "message": "Odtwórz film lub utwór."
+  },
+  "sourceCode": {
+    "message": "Kod źródłowy"
+  },
+  "extraLoud": {
+    "message": "Ekstra głośno"
+  },
+  "reloadPage": {
+    "message": "Odśwież stronę, aby zadziałało"
+  },
+  "highVolume": {
+    "message": "To głośno. Uważaj na słuch i głośniki."
+  }
+}

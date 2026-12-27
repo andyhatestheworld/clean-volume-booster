@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Ojačajte zvok katerega koli zavihka do 800 % za videe in igre. Celozaslonski način deluje. Lahka, zasebna, odprtokodna."
+  },
+  "volume": {
+    "message": "Glasnost"
+  },
+  "remember": {
+    "message": "Zapomni si glasnost na tem spletnem mestu"
+  },
+  "invert": {
+    "message": "Obrni smer miškinega kolesca"
+  },
+  "unsupported": {
+    "message": "Na tej strani ne deluje."
+  },
+  "clickToActivate": {
+    "message": "Kliknite stran za aktiviranje."
+  },
+  "blocked": {
+    "message": "Tega predvajalnika ni mogoče ojačati."
+  },
+  "noMedia": {
+    "message": "Predvajajte video ali pesem."
+  },
+  "sourceCode": {
+    "message": "Izvorna koda"
+  },
+  "extraLoud": {
+    "message": "Izjemno glasno"
+  },
+  "reloadPage": {
+    "message": "Za delovanje znova naložite stran"
+  },
+  "highVolume": {
+    "message": "To je glasno. Pazite na ušesa in zvočnike."
+  }
+}

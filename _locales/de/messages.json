@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Ton jedes Tabs auf bis zu 800 % verstärken, für Videos und Spiele. Vollbild bleibt intakt. Leicht, privat, Open Source."
+  },
+  "volume": {
+    "message": "Lautstärke"
+  },
+  "remember": {
+    "message": "Lautstärke für diese Website merken"
+  },
+  "invert": {
+    "message": "Mausrad umkehren"
+  },
+  "unsupported": {
+    "message": "Funktioniert auf dieser Seite nicht."
+  },
+  "clickToActivate": {
+    "message": "Klicken Sie zum Aktivieren auf die Seite."
+  },
+  "blocked": {
+    "message": "Dieser Player kann nicht verstärkt werden."
+  },
+  "noMedia": {
+    "message": "Video oder Musik abspielen."
+  },
+  "sourceCode": {
+    "message": "Quellcode"
+  },
+  "extraLoud": {
+    "message": "Extra laut"
+  },
+  "reloadPage": {
+    "message": "Seite neu laden, damit es funktioniert"
+  },
+  "highVolume": {
+    "message": "Das ist laut. Achten Sie auf Ohren und Lautsprecher."
+  }
+}

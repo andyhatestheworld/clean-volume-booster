@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Amplifica l'àudio de qualsevol pestanya fins al 800%. Pantalla completa intacta, lleuger, privat i de codi obert."
+  },
+  "volume": {
+    "message": "Volum"
+  },
+  "remember": {
+    "message": "Recorda el volum en aquest lloc"
+  },
+  "invert": {
+    "message": "Inverteix la roda de desplaçament"
+  },
+  "unsupported": {
+    "message": "No funciona en aquesta pàgina."
+  },
+  "clickToActivate": {
+    "message": "Fes clic a la pàgina per activar."
+  },
+  "blocked": {
+    "message": "Aquest reproductor no es pot amplificar."
+  },
+  "noMedia": {
+    "message": "Reprodueix un vídeo o una cançó."
+  },
+  "sourceCode": {
+    "message": "Codi font"
+  },
+  "extraLoud": {
+    "message": "Extra fort"
+  },
+  "reloadPage": {
+    "message": "Torna a carregar la pàgina perquè funcioni"
+  },
+  "highVolume": {
+    "message": "És molt fort. Compte amb les orelles i els altaveus."
+  }
+}

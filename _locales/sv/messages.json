@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Förstärk ljudet i valfri flik upp till 800 % för video och spel. Helskärm fungerar. Lätt, integritetsvänlig, öppen källkod."
+  },
+  "volume": {
+    "message": "Volym"
+  },
+  "remember": {
+    "message": "Kom ihåg volymen på den här webbplatsen"
+  },
+  "invert": {
+    "message": "Invertera mushjulscrollning"
+  },
+  "unsupported": {
+    "message": "Fungerar inte på den här sidan."
+  },
+  "clickToActivate": {
+    "message": "Klicka på sidan för att aktivera."
+  },
+  "blocked": {
+    "message": "Den här spelaren kan inte förstärkas."
+  },
+  "noMedia": {
+    "message": "Spela en video eller låt."
+  },
+  "sourceCode": {
+    "message": "Källkod"
+  },
+  "extraLoud": {
+    "message": "Extra högt"
+  },
+  "reloadPage": {
+    "message": "Ladda om sidan för att det ska fungera"
+  },
+  "highVolume": {
+    "message": "Det här är högt. Var rädd om öron och högtalare."
+  }
+}

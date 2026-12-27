@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Bármely lap hangja akár 800%-ra erősíthető videókhoz és játékokhoz. Ép teljes képernyő, könnyű, privát, nyílt forráskódú."
+  },
+  "volume": {
+    "message": "Hangerő"
+  },
+  "remember": {
+    "message": "Hangerő megjegyzése ezen a webhelyen"
+  },
+  "invert": {
+    "message": "Egérgörgő irányának megfordítása"
+  },
+  "unsupported": {
+    "message": "Nem működik ezen az oldalon."
+  },
+  "clickToActivate": {
+    "message": "Az aktiváláshoz kattintson az oldalra."
+  },
+  "blocked": {
+    "message": "Ez a lejátszó nem erősíthető."
+  },
+  "noMedia": {
+    "message": "Játsszon le egy videót vagy zenét."
+  },
+  "sourceCode": {
+    "message": "Forráskód"
+  },
+  "extraLoud": {
+    "message": "Extra hangos"
+  },
+  "reloadPage": {
+    "message": "A működéshez töltse újra az oldalt"
+  },
+  "highVolume": {
+    "message": "Ez hangos. Vigyázzon a fülére és a hangszórókra."
+  }
+}

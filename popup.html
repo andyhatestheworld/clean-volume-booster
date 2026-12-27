@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f2f2f7; --group-bg: #fff; --fg: #000; --muted: #6c6c70; --track: #e5e5ea;
+    --divider: rgba(60, 60, 67, .16); --accent: #007aff;
+    --switch-on: #34c759; --switch-off: #d1d1d6; --btn-active: #fff;
+    --warning: #b25000;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e; --group-bg: #2c2c2e; --fg: #fff; --muted: #98989d; --track: #3a3a3c;
+      --divider: rgba(235, 235, 245, .14); --accent: #0a84ff;
+      --switch-on: #30d158; --switch-off: #39393d; --btn-active: #48484a;
+      --warning: #ff9f0a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { width: 272px; margin: 0; padding: 14px; background: var(--bg); color: var(--fg);
+         font: 12px -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+         -webkit-font-smoothing: antialiased; }
+  .group { background: var(--group-bg); border-radius: 12px; overflow: hidden; }
+  .group + .group { margin-top: 10px; }
+  .volume { padding: 14px; }
+
+  header { display: flex; align-items: baseline; justify-content: space-between; }
+  h1 { margin: 0; font-size: 12px; font-weight: 500; color: var(--muted); }
+  output { font-size: 28px; font-weight: 600; letter-spacing: -.02em; line-height: 1;
+           font-variant-numeric: tabular-nums; }
+
+  #slider { -webkit-appearance: none; display: block; width: 100%; height: 22px; margin: 12px 0 0;
+            background: none; cursor: pointer; }
+  #slider::-webkit-slider-runnable-track {
+    height: 4px; border-radius: 9999px;
+    background: linear-gradient(to right, var(--accent) var(--p, 22.2%), var(--track) var(--p, 22.2%));
+  }
+  #slider::-webkit-slider-thumb {
+    -webkit-appearance: none; width: 22px; height: 22px; margin-top: -9px; border-radius: 50%;
+    background: #fff; border: .5px solid rgba(0, 0, 0, .1); box-shadow: 0 2px 4px rgba(0, 0, 0, .15);
+  }
+
+  .presets { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; padding: 2px;
+             margin-top: 12px; border-radius: 8px; background: var(--bg); }
+  button { padding: 4px 0; border: 0; border-radius: 6px; background: transparent; color: var(--muted);
+           font: inherit; font-size: 10px; font-weight: 500; cursor: pointer; }
+  button.active { background: var(--btn-active); color: var(--fg); box-shadow: 0 1px 2px rgba(0, 0, 0, .1); }
+
+  label { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+          padding: 10px 14px; cursor: pointer; }
+  .divider { margin-left: 14px; height: .5px; background: var(--divider); }
+
+  input[type=checkbox] { -webkit-appearance: none; flex: none; position: relative; width: 36px;
+    height: 21px; margin: 0; border-radius: 9999px; background: var(--switch-off); cursor: pointer;
+    transition: background .16s ease; }
+  input[type=checkbox]::after { content: ""; position: absolute; top: 2px; left: 2px; width: 17px;
+    height: 17px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0, 0, 0, .18);
+    transition: transform .16s ease; }
+  input[type=checkbox]:checked { background: var(--switch-on); }
+  input[type=checkbox]:checked::after { transform: translateX(15px); }
+
+  input:disabled, button:disabled { opacity: .4; cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  p { margin: 10px 0 0; color: var(--muted); text-align: center; }
+  p:empty { display: none; }
+  .warning { color: var(--warning); }
+  #reload { width: 100%; margin-top: 10px; padding: 9px; border-radius: 10px; background: var(--accent);
+            color: #fff; font-size: 12px; }
+  #reload[hidden] { display: none; }
+
+  footer { display: flex; gap: 6px; margin-top: 10px; }
+  footer a { display: flex; align-items: center; justify-content: center; gap: 7px; height: 32px;
+             border-radius: 10px; color: var(--muted); font-weight: 500; text-decoration: none;
+             transition: color .16s ease, background .16s ease; }
+  footer a:hover { color: var(--fg); }
+  footer svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2;
+               stroke-linecap: round; stroke-linejoin: round; }
+  .source { flex: 1; background: var(--group-bg); }
+  .coffee { width: 32px; }
+  .coffee:hover { background: var(--group-bg); }
+</style>
+</head>
+<body>
+  <div class="group volume">
+    <header>
+      <h1>Clean Volume Booster</h1>
+      <output id="value">100%</output>
+    </header>
+    <input id="slider" type="range" min="0" max="90" value="20" aria-label="Volume" data-i18n-label="volume">
+    <div class="presets">
+      <button data-v="50">50%</button>
+      <button data-v="100" class="active">100%</button>
+      <button data-v="200">200%</button>
+      <button data-v="400">400%</button>
+      <button data-v="800">800%</button>
+    </div>
+  </div>
+  <div class="group">
+    <label><span data-i18n="extraLoud">Extra loud</span><input id="extra" type="checkbox"></label>
+    <div class="divider"></div>
+    <label><span data-i18n="remember">Remember volume on this site</span><input id="remember" type="checkbox"></label>
+    <div class="divider"></div>
+    <label><span data-i18n="invert">Invert scroll wheel</span><input id="invert" type="checkbox"></label>
+  </div>
+  <p id="status" role="status"></p>
+  <button id="reload" data-i18n="reloadPage" hidden>Reload the page to make it work</button>
+  <footer>
+    <a class="source" href="https://github.com/andyhatestheworld/clean-volume-booster" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>
+      <span data-i18n="sourceCode">Source code</span>
+    </a>
+    <a class="coffee" href="https://buymeacoffee.com/andyeas" target="_blank" rel="noopener" title="Buy me a coffee" aria-label="Buy me a coffee">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h13v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3.5v3M13 3.5v3"/></svg>
+    </a>
+  </footer>
+  <script src="shared.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

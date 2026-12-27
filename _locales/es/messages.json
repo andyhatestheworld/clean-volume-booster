@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Amplifica el audio de cualquier pestaña hasta el 800 %. Sin romper la pantalla completa. Ligero, privado y de código abierto."
+  },
+  "volume": {
+    "message": "Volumen"
+  },
+  "remember": {
+    "message": "Recordar el volumen en este sitio"
+  },
+  "invert": {
+    "message": "Invertir la rueda de desplazamiento"
+  },
+  "unsupported": {
+    "message": "No funciona en esta página."
+  },
+  "clickToActivate": {
+    "message": "Haz clic en la página para activar."
+  },
+  "blocked": {
+    "message": "Este reproductor no se puede amplificar."
+  },
+  "noMedia": {
+    "message": "Reproduce un vídeo o una canción."
+  },
+  "sourceCode": {
+    "message": "Código fuente"
+  },
+  "extraLoud": {
+    "message": "Extra fuerte"
+  },
+  "reloadPage": {
+    "message": "Recarga la página para que funcione"
+  },
+  "highVolume": {
+    "message": "Está muy alto. Cuida tus oídos y altavoces."
+  }
+}

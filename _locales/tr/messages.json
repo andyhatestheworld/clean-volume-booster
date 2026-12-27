@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Her sekmenin sesini video ve oyunlarda %800'e kadar yükseltin. Tam ekran bozulmaz. Hafif, gizlilik dostu, açık kaynak."
+  },
+  "volume": {
+    "message": "Ses seviyesi"
+  },
+  "remember": {
+    "message": "Bu sitedeki ses seviyesini hatırla"
+  },
+  "invert": {
+    "message": "Fare tekerleğini ters çevir"
+  },
+  "unsupported": {
+    "message": "Bu sayfada çalışmaz."
+  },
+  "clickToActivate": {
+    "message": "Etkinleştirmek için sayfaya tıklayın."
+  },
+  "blocked": {
+    "message": "Bu oynatıcı güçlendirilemez."
+  },
+  "noMedia": {
+    "message": "Bir video veya şarkı oynatın."
+  },
+  "sourceCode": {
+    "message": "Kaynak kodu"
+  },
+  "extraLoud": {
+    "message": "Ekstra yüksek"
+  },
+  "reloadPage": {
+    "message": "Çalışması için sayfayı yenileyin"
+  },
+  "highVolume": {
+    "message": "Ses çok yüksek. Kulaklarınıza ve hoparlörlerinize dikkat edin."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Forsterk lyden i alle faner opptil 800 % for videoer og spill. Fullskjerm virker. Lett, personvernvennlig, åpen kildekode."
+  },
+  "volume": {
+    "message": "Lydstyrke"
+  },
+  "remember": {
+    "message": "Husk lydstyrken på dette nettstedet"
+  },
+  "invert": {
+    "message": "Inverter musehjulets retning"
+  },
+  "unsupported": {
+    "message": "Virker ikke på denne siden."
+  },
+  "clickToActivate": {
+    "message": "Klikk på siden for å aktivere."
+  },
+  "blocked": {
+    "message": "Denne spilleren kan ikke forsterkes."
+  },
+  "noMedia": {
+    "message": "Spill av en video eller en sang."
+  },
+  "sourceCode": {
+    "message": "Kildekode"
+  },
+  "extraLoud": {
+    "message": "Ekstra høyt"
+  },
+  "reloadPage": {
+    "message": "Last inn siden på nytt for at det skal virke"
+  },
+  "highVolume": {
+    "message": "Dette er høyt. Pass på ørene og høyttalerne."
+  }
+}

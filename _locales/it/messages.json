@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Amplifica l'audio di qualsiasi scheda fino all'800% per video e giochi. Schermo intero intatto, leggero, privato, open source."
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "remember": {
+    "message": "Ricorda il volume per questo sito"
+  },
+  "invert": {
+    "message": "Inverti la rotella di scorrimento"
+  },
+  "unsupported": {
+    "message": "Non funziona su questa pagina."
+  },
+  "clickToActivate": {
+    "message": "Fai clic sulla pagina per attivare."
+  },
+  "blocked": {
+    "message": "Questo lettore non può essere amplificato."
+  },
+  "noMedia": {
+    "message": "Riproduci un video o una canzone."
+  },
+  "sourceCode": {
+    "message": "Codice sorgente"
+  },
+  "extraLoud": {
+    "message": "Extra forte"
+  },
+  "reloadPage": {
+    "message": "Ricarica la pagina per farlo funzionare"
+  },
+  "highVolume": {
+    "message": "È molto forte. Attenzione a orecchie e casse."
+  }
+}

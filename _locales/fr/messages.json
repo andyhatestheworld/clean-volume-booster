@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Amplifiez le son de tout onglet jusqu'à 800 % (vidéos, jeux). Plein écran préservé. Léger, respectueux, open source."
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "remember": {
+    "message": "Mémoriser le volume pour ce site"
+  },
+  "invert": {
+    "message": "Inverser la molette"
+  },
+  "unsupported": {
+    "message": "Ne fonctionne pas sur cette page."
+  },
+  "clickToActivate": {
+    "message": "Cliquez sur la page pour activer."
+  },
+  "blocked": {
+    "message": "Ce lecteur ne peut pas être amplifié."
+  },
+  "noMedia": {
+    "message": "Lancez une vidéo ou une musique."
+  },
+  "sourceCode": {
+    "message": "Code source"
+  },
+  "extraLoud": {
+    "message": "Extra fort"
+  },
+  "reloadPage": {
+    "message": "Rechargez la page pour que ça marche"
+  },
+  "highVolume": {
+    "message": "C'est fort. Attention à vos oreilles et à vos enceintes."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Pastipriniet jebkuras cilnes skaņu līdz 800% video un spēlēm. Pilnekrāns darbojas. Viegls, privāts, atvērtā koda."
+  },
+  "volume": {
+    "message": "Skaļums"
+  },
+  "remember": {
+    "message": "Atcerēties skaļumu šajā vietnē"
+  },
+  "invert": {
+    "message": "Apgriezt ritināšanas riteni"
+  },
+  "unsupported": {
+    "message": "Šajā lapā tas nedarbojas."
+  },
+  "clickToActivate": {
+    "message": "Noklikšķiniet uz lapas, lai aktivizētu."
+  },
+  "blocked": {
+    "message": "Šo atskaņotāju nevar pastiprināt."
+  },
+  "noMedia": {
+    "message": "Atskaņojiet video vai dziesmu."
+  },
+  "sourceCode": {
+    "message": "Pirmkods"
+  },
+  "extraLoud": {
+    "message": "Īpaši skaļi"
+  },
+  "reloadPage": {
+    "message": "Lai darbotos, pārlādējiet lapu"
+  },
+  "highVolume": {
+    "message": "Tas ir skaļi. Saudzējiet ausis un skaļruņus."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Boost any tab's audio up to 800% for videos and games. No broken fullscreen, lightweight, privacy-friendly, open-source."
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "remember": {
+    "message": "Remember volume on this site"
+  },
+  "invert": {
+    "message": "Invert scroll wheel"
+  },
+  "unsupported": {
+    "message": "Doesn't work on this page."
+  },
+  "clickToActivate": {
+    "message": "Click the page to activate."
+  },
+  "blocked": {
+    "message": "This player can't be boosted."
+  },
+  "noMedia": {
+    "message": "Play a video or a song."
+  },
+  "sourceCode": {
+    "message": "Source code"
+  },
+  "extraLoud": {
+    "message": "Extra loud"
+  },
+  "reloadPage": {
+    "message": "Reload the page to make it work"
+  },
+  "highVolume": {
+    "message": "This is loud. Mind your ears and speakers."
+  }
+}

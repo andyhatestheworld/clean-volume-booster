@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Pojačajte zvuk bilo koje kartice do 800% za videozapise i igre. Cijeli zaslon radi. Lagano, privatno, otvorenog koda."
+  },
+  "volume": {
+    "message": "Glasnoća"
+  },
+  "remember": {
+    "message": "Zapamti glasnoću na ovoj web-lokaciji"
+  },
+  "invert": {
+    "message": "Obrni kotačić za pomicanje"
+  },
+  "unsupported": {
+    "message": "Ne radi na ovoj stranici."
+  },
+  "clickToActivate": {
+    "message": "Kliknite stranicu za aktiviranje."
+  },
+  "blocked": {
+    "message": "Ovaj se player ne može pojačati."
+  },
+  "noMedia": {
+    "message": "Pokrenite videozapis ili pjesmu."
+  },
+  "sourceCode": {
+    "message": "Izvorni kod"
+  },
+  "extraLoud": {
+    "message": "Ekstra glasno"
+  },
+  "reloadPage": {
+    "message": "Ponovno učitajte stranicu da bi radilo"
+  },
+  "highVolume": {
+    "message": "Ovo je glasno. Čuvajte uši i zvučnike."
+  }
+}

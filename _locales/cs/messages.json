@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Zesilte zvuk libovolné karty až na 800 % pro videa i hry. Celá obrazovka funguje, lehké, soukromé a open-source."
+  },
+  "volume": {
+    "message": "Hlasitost"
+  },
+  "remember": {
+    "message": "Zapamatovat hlasitost na tomto webu"
+  },
+  "invert": {
+    "message": "Převrátit rolování kolečka"
+  },
+  "unsupported": {
+    "message": "Na této stránce nefunguje."
+  },
+  "clickToActivate": {
+    "message": "Kliknutím na stránku aktivujte."
+  },
+  "blocked": {
+    "message": "Tento přehrávač nelze zesílit."
+  },
+  "noMedia": {
+    "message": "Pusťte video nebo skladbu."
+  },
+  "sourceCode": {
+    "message": "Zdrojový kód"
+  },
+  "extraLoud": {
+    "message": "Extra hlasitě"
+  },
+  "reloadPage": {
+    "message": "Aby to fungovalo, načtěte stránku znovu"
+  },
+  "highVolume": {
+    "message": "Je to hlasité. Chraňte svůj sluch i reproduktory."
+  }
+}

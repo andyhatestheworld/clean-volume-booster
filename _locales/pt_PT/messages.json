@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Amplifique o áudio de qualquer separador até 800% em vídeos e jogos. Ecrã inteiro intacto. Leve, privado e de código aberto."
+  },
+  "volume": {
+    "message": "Volume"
+  },
+  "remember": {
+    "message": "Lembrar o volume neste site"
+  },
+  "invert": {
+    "message": "Inverter a roda de deslocamento"
+  },
+  "unsupported": {
+    "message": "Não funciona nesta página."
+  },
+  "clickToActivate": {
+    "message": "Clique na página para ativar."
+  },
+  "blocked": {
+    "message": "Este reprodutor não pode ser amplificado."
+  },
+  "noMedia": {
+    "message": "Reproduza um vídeo ou uma música."
+  },
+  "sourceCode": {
+    "message": "Código-fonte"
+  },
+  "extraLoud": {
+    "message": "Extra alto"
+  },
+  "reloadPage": {
+    "message": "Recarregue a página para funcionar"
+  },
+  "highVolume": {
+    "message": "Está muito alto. Cuidado com os ouvidos e as colunas."
+  }
+}

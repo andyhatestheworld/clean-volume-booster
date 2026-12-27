@@ -1,0 +1,38 @@
+{
+  "description": {
+    "message": "Amplifică sunetul oricărei file până la 800%, în videoclipuri și jocuri. Ecran complet intact, ușoară, privată, open-source."
+  },
+  "volume": {
+    "message": "Volum"
+  },
+  "remember": {
+    "message": "Ține minte volumul pe acest site"
+  },
+  "invert": {
+    "message": "Inversează rotița"
+  },
+  "unsupported": {
+    "message": "Nu funcționează pe această pagină."
+  },
+  "clickToActivate": {
+    "message": "Dă un click în pagină pentru activare."
+  },
+  "blocked": {
+    "message": "Acest player nu permite amplificarea."
+  },
+  "noMedia": {
+    "message": "Pornește un videoclip sau o piesă."
+  },
+  "sourceCode": {
+    "message": "Cod sursă"
+  },
+  "extraLoud": {
+    "message": "Extra tare"
+  },
+  "reloadPage": {
+    "message": "Reîncarcă pagina ca să funcționeze"
+  },
+  "highVolume": {
+    "message": "E foarte tare. Atenție la urechi și la boxe."
+  }
+}
