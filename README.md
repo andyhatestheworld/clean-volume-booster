@@ -1,16 +1,19 @@
 <p align="center"><img src="docs/banner.svg" alt="clean-volume-booster: louder tabs" width="100%"></p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/andyhatestheworld/clean-volume-booster" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/manifest-V3-007aff" alt="Manifest V3">
-  <img src="https://img.shields.io/badge/dependencies-none-3fb950" alt="Dependencies: none">
-  <img src="https://img.shields.io/badge/tracking-none-3fb950" alt="Tracking: none">
-  <img src="https://img.shields.io/badge/languages-28-555" alt="28 languages">
+  <a href="https://chromewebstore.google.com/detail/clean-volume-booster/gnpiefpnmcjffacipldmiigmflhkjdim"><img src="docs/badges/store.svg" alt="Install from the Chrome Web Store"></a>
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="License: MIT"></a>
+  <img src="docs/badges/manifest.svg" alt="Manifest V3">
+  <img src="docs/badges/dependencies.svg" alt="Dependencies: none">
+  <img src="docs/badges/tracking.svg" alt="Tracking: none">
+  <img src="docs/badges/languages.svg" alt="28 languages">
 </p>
 
 # Clean Volume Booster
 
 A browser extension that makes any tab louder, up to 800%. For Chrome, Edge, Brave, Opera, Opera GX, Vivaldi, Arc and other Chromium browsers. It works on videos, music and browser games, and **fullscreen stays real fullscreen**. No ads, no account, no tracking.
+
+**[Install it from the Chrome Web Store](https://chromewebstore.google.com/detail/clean-volume-booster/gnpiefpnmcjffacipldmiigmflhkjdim)**: one click, free, and it updates by itself.
 
 > If this made something finally loud enough, consider leaving a star - it helps others find it.
 
@@ -42,7 +45,13 @@ So I built one that does both. Then I found out it did nothing in online games, 
 - **Nothing in the way at 100%**: a page you did not boost keeps its original sound.
 - **Light and dark**, following your system, and **28 languages**, following your browser.
 
-## Try it in 30 seconds
+## Install
+
+**[Get it from the Chrome Web Store](https://chromewebstore.google.com/detail/clean-volume-booster/gnpiefpnmcjffacipldmiigmflhkjdim)**, then click the icon and move the slider. In tabs that were already open, some sites need a reload first; the popup offers it when that is the case.
+
+Needs a browser based on Chromium 119 or newer.
+
+### From the source
 
 ```bash
 git clone https://github.com/andyhatestheworld/clean-volume-booster
@@ -51,9 +60,6 @@ git clone https://github.com/andyhatestheworld/clean-volume-booster
 1. Open `chrome://extensions` (`edge://extensions`, `brave://extensions` and so on also work).
 2. Turn on **Developer mode**.
 3. Click **Load unpacked** and pick the `clean-volume-booster` folder.
-4. Click the icon and move the slider. In tabs that were already open, some sites need a reload first; the popup offers it when that is the case.
-
-Needs a browser based on Chromium 119 or newer.
 
 ## How it works
 
